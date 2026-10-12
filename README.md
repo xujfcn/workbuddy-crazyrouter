@@ -30,7 +30,7 @@ https://cn.crazyrouter.com
 iwr https://raw.githubusercontent.com/xujfcn/workbuddy-crazyrouter/main/setup-workbuddy-crazyrouter.ps1 -UseB | iex
 ```
 
-脚本会提示输入 Crazyrouter API Key。API Key 只会写入本机 WorkBuddy 配置文件，不会上传到其它地方。
+脚本会提示输入 Crazyrouter API Key。脚本将 API Key 写入本机 WorkBuddy 配置文件。WorkBuddy 调用模型时，会将密钥发送给配置的 Crazyrouter API 服务用于鉴权。
 
 也可以先设置环境变量，避免交互输入：
 
